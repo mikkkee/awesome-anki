@@ -25,6 +25,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
   - [Card Creation \& AI](#card-creation--ai)
     - [Card Builders \& Generators](#card-builders--generators)
     - [Built-in Formats \& Templating](#built-in-formats--templating)
+    - [Card Templates \& Themes](#card-templates--themes)
   - [Language Learning](#language-learning)
     - [Dictionaries \& Extensions](#dictionaries--extensions)
     - [Video, Audio \& Subtitles](#video-audio--subtitles)
@@ -79,6 +80,10 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 - [Anki Card Templates](https://docs.ankiweb.net/templates/intro.html) - How to style card layouts using HTML and CSS. `free` `oss` `local`
 - [CrowdAnki](https://github.com/Stvad/CrowdAnki) - Export decks as JSON files to manage, version-control, and edit them via Git. `free` `oss` `local`
 - [Brain Brew](https://github.com/ohare93/brain-brew) - A developer-friendly build tool for creating decks from local CSVs and text files. `free` `oss` `local`
+
+### Card Templates & Themes
+
+- [Anki Programming Snippets](https://github.com/badlydrawnrob/anki) - Card designs built for studying code — syntax highlighting, monospace layout, and clear visual hierarchy. `free` `oss` `local`
 
 ## Language Learning
 
@@ -158,6 +163,8 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 - [Writing Anki Add-ons Guide](https://addon-docs.ankiweb.net/) - Official developer introduction to Python hooks, UI manipulation, and add-on distribution. `free` `oss`
 - [AnkiConnect API Docs](https://git.sr.ht/~foosoft/anki-connect) - API endpoint list for controlling Anki features headlessly over HTTP. `free` `oss` `local`
 - [genanki](https://github.com/kerrickstaley/genanki) - Python library for generating valid `.apkg` files programmatically without launching Anki. `free` `oss` `local`
+- [apy](https://github.com/lervag/apy) - Terminal-based tool for adding, editing, and reviewing cards without opening the GUI. `free` `oss` `local`
+- [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) - MCP server that lets AI assistants read and write cards through AnkiConnect. `free` `oss` `local`
 - [FSRS Implementations](https://github.com/open-spaced-repetition/awesome-fsrs#implementation) - FSRS core code libraries available in Rust, Python, Go, TypeScript, Swift, and Java. `free` `oss`
 
 ## Learning Strategy & Theory
