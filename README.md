@@ -35,6 +35,8 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
     - [Notion, Kindle \& Web](#notion-kindle--web)
   - [FSRS \& Scheduling](#fsrs--scheduling)
   - [Stats \& Progress Tracking](#stats--progress-tracking)
+  - [Gamification \& Motivation](#gamification--motivation)
+  - [UI \& Workspace Enhancements](#ui--workspace-enhancements)
   - [Mobile \& Syncing](#mobile--syncing)
   - [Pre-made Decks \& Collaboration](#pre-made-decks--collaboration)
   - [Developer Tools](#developer-tools)
@@ -69,6 +71,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 ### Card Builders & Generators
 
 - [2anki](https://2anki.net/) - Converts PDFs, Markdown, Notion pages, EPUBs, and Kindle clips into `.apkg` decks. Features optional AI generation. `freemium` `oss`
+- [AnkiBrain](https://ankiweb.net/shared/info/1915225457) - AI-powered add-on using GPT for auto-generating cards, document analysis, and in-app chat. `freemium`
 - [Limbiks](https://www.limbiks.com/) - Upload documents, slides, videos, or web links to generate flashcards and image occlusions automatically. `freemium`
 - [Revisely Flashcard Generator](https://www.revisely.com/flashcard-generator) - Extracts flashcard prompts from notes, PDFs, and slide decks. `freemium`
 - [Flashka](https://www.flashka.ai/) - AI notebook that generates cards and image occlusions from PDFs with an option to export to Anki. `freemium`
@@ -141,6 +144,17 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 - [Anki Statistics Guide](https://docs.ankiweb.net/stats.html) - How to read built-in graphs for retention, workload estimates, and intervals. `free` `oss` `local`
 - [Review Heatmap](#essential-add-ons) - Track daily review output visually. See [Essential Add-ons](#essential-add-ons).
 - [FSRS Visualizer](#fsrs--scheduling) - Predict upcoming study workloads based on current retention rates. See [FSRS & Scheduling](#fsrs--scheduling).
+- [Search Stats Extended](https://ankiweb.net/shared/info/1613056169) - Adds 30+ extra graphs to Anki's stats screen — retention trends, FSRS calibration, stability over time, interval distributions, and more. `free` `oss`
+
+## Gamification & Motivation
+
+- [Ankimon](https://ankiweb.net/shared/info/1908235722) - Catch, train, and battle Pokemon as you review cards — one of the most popular gamification add-ons. `free` `oss`
+
+## UI & Workspace Enhancements
+
+- [SynapsePro](https://ankiweb.net/shared/info/236979321) - All-in-one workspace overhaul with dashboard, timer, stats, and custom themes. `freemium`
+- [Onigiri](https://ankiweb.net/shared/info/1011095603) - Modern UI redesign with a cleaner layout and updated visual style. `free` `oss`
+- [Advanced Review Bottom Bar](https://ankiweb.net/shared/info/1136455830) - Customizes the review screen bottom bar with extra info like remaining count, ETA, and intervals. `free` `oss`
 
 ## Mobile & Syncing
 
@@ -169,7 +183,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 
 ## Learning Strategy & Theory
 
-- ⭐ [20 Rules of Formulating Knowledge](https://www.supermemo.com/en/blog/twenty-rules-of-formulating-knowledge) - Piotr Wozniak's timeless essay on how to frame complex ideas into clear, effective flashcards. `free`
+- ⭐ [20 Rules of Formulating Knowledge](https://supermemo.guru/wiki/20_rules_of_knowledge_formulation) - Piotr Wozniak's timeless essay on how to frame complex ideas into clear, effective flashcards. `free`
 - [Augmenting Long-Term Memory](https://augmentingcognition.com/ltm.html) - Michael Nielsen's detailed essay on applying spaced repetition to research, personal reading, and deep work. `free`
 - [Anki Background & Principles](https://docs.ankiweb.net/background.html) - Core principles behind active recall, retention curves, and learning theory. `free` `oss`
 - [Refold Anki Setup](https://refold.la/roadmap/stage-1/a/anki-setup/) - Practical guide tailored for immersion-based language learners. `free`
