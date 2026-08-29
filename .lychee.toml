@@ -1,0 +1,10 @@
+cache = true
+max_cache_age = "2d"
+max_retries = 3
+retry_wait_time = 2
+timeout = 30
+accept = [200, 206, 429]
+exclude = [
+  "^https://github.com/mikkkee/awesome-anki/issues$",
+  "^https://www.supermemo.com/en/blog/twenty-rules-of-formulating-knowledge$"
+]

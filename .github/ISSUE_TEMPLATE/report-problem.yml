@@ -1,0 +1,42 @@
+name: Report an outdated or broken entry
+description: Flag a dead link, compatibility problem, inaccurate description, or other issue.
+title: "Problem: "
+labels:
+  - correction
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      placeholder: Project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Entry URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Problem type
+      options:
+        - Broken or redirected link
+        - No longer maintained
+        - Incompatible with current Anki
+        - Inaccurate description or label
+        - Security or privacy concern
+        - Better maintained replacement exists
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What changed?
+      description: Include reproduction details and an official source when possible.
+    validations:
+      required: true
+

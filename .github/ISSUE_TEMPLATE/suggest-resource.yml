@@ -1,0 +1,80 @@
+name: Suggest a resource
+description: Propose a high-quality tool, add-on, integration, deck, or guide.
+title: "Suggestion: "
+labels:
+  - suggestion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read `CONTRIBUTING.md` before submitting. Inclusion is editorial and is not guaranteed.
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: Project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - Start Here
+        - Essential Add-ons
+        - Create Cards
+        - Learn Languages
+        - Import and Integrate
+        - FSRS and Scheduling
+        - Statistics and Analysis
+        - Mobile and Web
+        - Decks and Collaboration
+        - Build with Anki
+        - Learn Better
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Why is this one of the best options?
+      description: Explain the user problem, distinct value, and important limitations.
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Maintenance and compatibility evidence
+      description: Include the last meaningful update and supported Anki versions/platforms.
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Pricing, source, and data handling
+      description: State whether it is free/paid, open/closed source, and local/cloud-hosted.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Relationship disclosure
+      description: State any relationship to the project, including "None" when unaffiliated.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched the README and existing issues for duplicates.
+          required: true
+        - label: I read and followed CONTRIBUTING.md.
+          required: true
+
