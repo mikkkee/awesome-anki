@@ -75,6 +75,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 - [Limbiks](https://www.limbiks.com/) - Upload documents, slides, videos, or web links to generate flashcards and image occlusions automatically. `freemium`
 - [Revisely Flashcard Generator](https://www.revisely.com/flashcard-generator) - Extracts flashcard prompts from notes, PDFs, and slide decks. `freemium`
 - [Flashka](https://www.flashka.ai/) - AI notebook that generates cards and image occlusions from PDFs with an option to export to Anki. `freemium`
+- [pdf2anki](https://github.com/shimo4228/pdf2anki) - Generates Anki-ready cards from PDFs, text, and Markdown with Claude AI, then lets users review and edit them in a terminal UI before exporting TSV or JSON; requires an Anthropic API key. `oss`
 
 ### Built-in Formats & Templating
 
