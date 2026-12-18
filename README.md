@@ -167,6 +167,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 *Tip: Always inspect third-party decks before importing to ensure card formatting suits your workflow.*
 
 - [Ultimate Geography](https://github.com/anki-geo/ultimate-geography) - High-quality open-source deck covering flags, capitals, maps, and territories. `free` `oss`
+- [Japanese Tea Label Kanji](https://github.com/carrabre/japanese-tea-kanji-anki) - Open-source 91-card deck (`.apkg`, CSV/TSV/JSON, Python generator) for reading real Japanese tea tin kanji, cultivars, prefectures, and Reiwa era dates. `free` `oss`
 - [AnkiHub](https://www.ankihub.net/) - Collaborative deck-hosting platform featuring crowd-sourced improvements, automated updates, and medical decks. `freemium`
 - [AnKing Step Deck](https://www.ankihub.net/step-deck) - Massive community-maintained deck designed for USMLE medical exams. `paid`
 - [AnkiCollab](https://www.ankicollab.com/) - Free alternative for co-authoring and sharing decks with friends or study groups. `free` `oss`
