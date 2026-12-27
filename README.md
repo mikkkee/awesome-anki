@@ -96,6 +96,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 - [VocabSieve](https://github.com/FreeLanguageTools/vocabsieve) - Pulls sentence context, frequency data, and definitions from local dictionaries straight into Anki. `free` `oss` `local`
 - ⭐ [Wordwise](https://wordwise.me/) - Look up words while reading in your browser and send them to Anki in one click, with context, audio, and polished card template. `freemium`
 - [Migaku](https://migaku.com/) - All-in-one suite for sentence mining across web pages, videos, and ebook formats. `paid`
+- [KanaPanel](https://kanapanel.com/) - Large-text manga reader for low vision that exports the Japanese words and sentences you save as an Anki import file. `freemium` `oss`
 
 ### Video, Audio & Subtitles
 
