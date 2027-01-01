@@ -179,6 +179,7 @@ Anki is a free, open-source flashcard app built around spaced repetition. This g
 - [genanki](https://github.com/kerrickstaley/genanki) - Python library for generating valid `.apkg` files programmatically without launching Anki. `free` `oss` `local`
 - [apy](https://github.com/lervag/apy) - Terminal-based tool for adding, editing, and reviewing cards without opening the GUI. `free` `oss` `local`
 - [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) - MCP server that lets AI assistants read and write cards through AnkiConnect. `free` `oss` `local`
+- [Ankinize](https://ankinize.com/) - Hosted MCP server, REST API, and sync for Anki, so AI assistants can search, create, and review flashcards without a desktop app. `freemium`
 - [FSRS Implementations](https://github.com/open-spaced-repetition/awesome-fsrs#implementation) - FSRS core code libraries available in Rust, Python, Go, TypeScript, Swift, and Java. `free` `oss`
 
 ## Learning Strategy & Theory
